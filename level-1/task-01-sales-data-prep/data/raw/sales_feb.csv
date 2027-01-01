@@ -1,0 +1,1026 @@
+order_id,date,store,product,price,quantity
+2000,2026-02-15,East Gate,Charger,9.0,4.0
+2001,2026-02-20,North Park,Rice 5kg,6.5,3.0
+2002,2026-02-22,  CENTRAL ,Charger,9.0,1.0
+2003,2026-02-22,Central,Jeans,22.0,2.0
+2004,2026-02-10,Central,Charger,9.0,1.0
+2005,2026-02-28,East Gate,Charger,9.0,1.0
+2006,2026-02-01,North Park,Shampoo,3.8,2.0
+2007,14/02/2026,North Park,Headphones,18.0,2.0
+2008,2026-02-18,North Park,Cooking Oil 1L,2.2,1.0
+2009,2026-02-02,North Park,Soap Pack,2.5,2.0
+2010,2026-02-13,  EAST GATE ,Cooking Oil 1L,2.2,3.0
+2011,2026-02-17,East Gate,Soap Pack,2.5,1.0
+2012,2026-02-18,  CENTRAL ,Headphones,18.0,2.0
+2013,2026-02-04,Lake View,Soap Pack,2.5,1.0
+2014,2026-02-08,North Park,Rice 5kg,6.5,1.0
+2015,2026-02-07,Central,Shampoo,3.8,1.0
+2016,2026-02-18,  EAST GATE ,Headphones,18.0,3.0
+2017,10/02/2026,Central,T-Shirt,8.0,4.0
+2018,2026-02-17,  CENTRAL ,T-Shirt,8.0,4.0
+2019,2026-02-21,Central,Soap Pack,2.5,
+2020,23/02/2026,North Park,Shampoo,3.8,4.0
+2021,06/02/2026,Lake View,T-Shirt,8.0,5.0
+2022,2026-02-26,  NORTH PARK ,Jeans,22.0,2.0
+2023,2026-02-05,  CENTRAL ,Charger,9.0,4.0
+2024,2026-02-01,  CENTRAL ,T-Shirt,8.0,5.0
+2025,2026-02-02,East Gate,Charger,9.0,3.0
+2026,2026-02-06,East Gate,Headphones,18.0,5.0
+2027,2026-02-25,East Gate,Rice 5kg,6.5,1.0
+2028,2026-02-06,Lake View,Soap Pack,2.5,5.0
+2029,20/02/2026,Lake View,Soap Pack,2.5,3.0
+2030,2026-02-12,East Gate,Rice 5kg,6.5,2.0
+2031,2026-02-02,Lake View,Cooking Oil 1L,2.2,1.0
+2032,2026-02-13,North Park,Headphones,18.0,4.0
+2033,2026-02-01,North Park,Shampoo,3.8,3.0
+2034,2026-02-14,North Park,Cooking Oil 1L,2.2,2.0
+2035,2026-02-16,  CENTRAL ,Shampoo,3.8,2.0
+2036,2026-02-15,Central,Shampoo,3.8,5.0
+2037,2026-02-08,  LAKE VIEW ,Cooking Oil 1L,2.2,3.0
+2038,2026-02-22,East Gate,Rice 5kg,6.5,1.0
+2039,2026-02-17,Central,Headphones,18.0,2.0
+2040,2026-02-08,Central,Headphones,18.0,1.0
+2041,2026-02-13,Central,Soap Pack,2.5,4.0
+2042,2026-02-04,East Gate,T-Shirt,8.0,5.0
+2043,2026-02-26,North Park,Charger,9.0,5.0
+2044,2026-02-22,North Park,Headphones,18.0,
+2045,09/02/2026,Central,Rice 5kg,6.5,4.0
+2046,2026-02-19,East Gate,Charger,9.0,3.0
+2047,2026-02-20,North Park,Rice 5kg,6.5,4.0
+2048,18/02/2026,East Gate,Rice 5kg,6.5,1.0
+2049,2026-02-02,  LAKE VIEW ,Soap Pack,2.5,3.0
+2050,2026-02-25,Central,Jeans,22.0,3.0
+2051,2026-02-27,East Gate,Rice 5kg,6.5,1.0
+2052,2026-02-28,Lake View,Shampoo,3.8,3.0
+2053,2026-02-28,  LAKE VIEW ,Shampoo,3.8,4.0
+2054,2026-02-27,Central,Soap Pack,2.5,2.0
+2055,2026-02-21,East Gate,Charger,9.0,3.0
+2056,2026-02-02,East Gate,Shampoo,3.8,2.0
+2057,2026-02-14,North Park,Cooking Oil 1L,2.2,2.0
+2058,2026-02-07,Central,Rice 5kg,6.5,1.0
+2059,2026-02-07,East Gate,Cooking Oil 1L,2.2,2.0
+2060,2026-02-24,East Gate,Cooking Oil 1L,2.2,5.0
+2061,2026-02-23,Lake View,T-Shirt,8.0,5.0
+2062,2026-02-15,  LAKE VIEW ,Soap Pack,2.5,4.0
+2063,2026-02-21,Central,Soap Pack,2.5,4.0
+2064,2026-02-04,Central,Headphones,18.0,4.0
+2065,2026-02-07,  EAST GATE ,T-Shirt,8.0,3.0
+2066,2026-02-25,North Park,Cooking Oil 1L,2.2,3.0
+2067,2026-02-13,North Park,Soap Pack,2.5,4.0
+2068,2026-02-16,Lake View,Shampoo,3.8,4.0
+2069,2026-02-13,Central,Headphones,18.0,3.0
+2070,2026-02-06,Central,Shampoo,3.8,3.0
+2071,2026-02-24,Central,Cooking Oil 1L,2.2,3.0
+2072,2026-02-22,North Park,Jeans,22.0,2.0
+2073,2026-02-20,North Park,Soap Pack,2.5,2.0
+2074,2026-02-10,Central,Rice 5kg,6.5,1.0
+2075,2026-02-19,North Park,Jeans,22.0,3.0
+2076,2026-02-27,North Park,Cooking Oil 1L,2.2,4.0
+2077,2026-02-19,Lake View,Headphones,18.0,4.0
+2078,2026-02-14,  LAKE VIEW ,Headphones,18.0,5.0
+2079,2026-02-08,East Gate,Shampoo,3.8,1.0
+2080,15/02/2026,East Gate,T-Shirt,8.0,4.0
+2081,2026-02-11,North Park,T-Shirt,8.0,4.0
+2082,18/02/2026,East Gate,Jeans,22.0,3.0
+2083,2026-02-02,Lake View,Rice 5kg,6.5,2.0
+2084,2026-02-06,Central,Shampoo,3.8,2.0
+2085,2026-02-23,North Park,Cooking Oil 1L,2.2,4.0
+2086,2026-02-11,Lake View,Jeans,22.0,5.0
+2087,2026-02-13,East Gate,Rice 5kg,6.5,4.0
+2088,16/02/2026,North Park,T-Shirt,8.0,3.0
+2089,2026-02-13,Central,Jeans,22.0,4.0
+2090,2026-02-22,Central,Charger,9.0,1.0
+2091,2026-02-07,Central,Shampoo,3.8,4.0
+2092,2026-02-22,Lake View,Rice 5kg,6.5,1.0
+2093,2026-02-06,  LAKE VIEW ,Jeans,22.0,5.0
+2094,2026-02-11,North Park,Rice 5kg,6.5,5.0
+2095,2026-02-17,Lake View,Rice 5kg,6.5,3.0
+2096,2026-02-25,East Gate,Charger,9.0,2.0
+2097,2026-02-07,East Gate,Headphones,18.0,4.0
+2098,17/02/2026,Central,Jeans,22.0,4.0
+2099,2026-02-02,Lake View,Headphones,18.0,4.0
+2100,2026-02-03,East Gate,Rice 5kg,6.5,3.0
+2101,2026-02-22,East Gate,Rice 5kg,6.5,2.0
+2102,2026-02-21,North Park,Shampoo,3.8,1.0
+2103,2026-02-11,North Park,Rice 5kg,6.5,2.0
+2104,2026-02-18,East Gate,Charger,9.0,3.0
+2105,2026-02-11,Central,Rice 5kg,6.5,3.0
+2106,2026-02-08,Lake View,T-Shirt,8.0,3.0
+2107,13/02/2026,Central,Headphones,18.0,2.0
+2108,2026-02-09,  EAST GATE ,Jeans,22.0,5.0
+2109,2026-02-23,Central,Cooking Oil 1L,2.2,2.0
+2110,2026-02-12,Central,Soap Pack,2.5,5.0
+2111,09/02/2026,North Park,T-Shirt,8.0,2.0
+2112,2026-02-16,Central,Headphones,18.0,3.0
+2113,2026-02-22,North Park,Soap Pack,2.5,4.0
+2114,08/02/2026,North Park,Shampoo,3.8,2.0
+2115,2026-02-27,North Park,Headphones,18.0,2.0
+2116,2026-02-13,  LAKE VIEW ,Charger,9.0,2.0
+2117,2026-02-19,Lake View,Soap Pack,2.5,5.0
+2118,2026-02-27,  EAST GATE ,Rice 5kg,6.5,1.0
+2119,13/02/2026,  NORTH PARK ,T-Shirt,8.0,3.0
+2120,2026-02-06,Lake View,Charger,9.0,4.0
+2121,2026-02-21,Lake View,Charger,9.0,4.0
+2122,2026-02-01,Central,Soap Pack,2.5,3.0
+2123,2026-02-13,Lake View,Cooking Oil 1L,2.2,1.0
+2124,2026-02-28,East Gate,T-Shirt,8.0,1.0
+2125,2026-02-12,North Park,Headphones,18.0,3.0
+2126,2026-02-20,Central,Charger,9.0,5.0
+2127,2026-02-15,North Park,Rice 5kg,6.5,
+2128,2026-02-07,North Park,Shampoo,3.8,5.0
+2129,2026-02-09,Lake View,Soap Pack,2.5,4.0
+2130,2026-02-15,East Gate,Rice 5kg,6.5,1.0
+2131,2026-02-03,Lake View,Charger,9.0,2.0
+2132,2026-02-12,Central,Rice 5kg,6.5,2.0
+2133,2026-02-12,North Park,Jeans,22.0,5.0
+2134,2026-02-24,Lake View,Charger,9.0,3.0
+2135,2026-02-04,North Park,Jeans,22.0,2.0
+2136,2026-02-24,Lake View,Headphones,18.0,2.0
+2137,2026-02-12,Lake View,Shampoo,3.8,3.0
+2138,2026-02-19,North Park,Headphones,18.0,1.0
+2139,16/02/2026,Lake View,Soap Pack,2.5,2.0
+2140,2026-02-09,North Park,Rice 5kg,6.5,1.0
+2141,2026-02-27,Central,Shampoo,3.8,4.0
+2142,2026-02-07,North Park,Shampoo,3.8,4.0
+2143,02/02/2026,North Park,T-Shirt,8.0,3.0
+2144,2026-02-22,Central,Shampoo,3.8,1.0
+2145,2026-02-18,  EAST GATE ,Soap Pack,2.5,2.0
+2146,2026-02-25,Lake View,Soap Pack,2.5,5.0
+2147,2026-02-13,Central,Shampoo,3.8,
+2148,2026-02-01,East Gate,Jeans,22.0,1.0
+2149,2026-02-01,East Gate,Shampoo,3.8,1.0
+2150,2026-02-13,Central,Headphones,18.0,5.0
+2151,2026-02-07,Central,Shampoo,3.8,1.0
+2152,2026-02-26,North Park,Headphones,18.0,3.0
+2153,2026-02-04,Lake View,Shampoo,3.8,5.0
+2154,2026-02-25,Lake View,Rice 5kg,6.5,4.0
+2155,2026-02-07,North Park,Cooking Oil 1L,2.2,3.0
+2156,2026-02-04,  LAKE VIEW ,Headphones,18.0,2.0
+2157,2026-02-08,Central,Headphones,18.0,1.0
+2158,2026-02-05,Lake View,Cooking Oil 1L,2.2,1.0
+2159,2026-02-12,East Gate,T-Shirt,8.0,5.0
+2160,2026-02-10,  LAKE VIEW ,T-Shirt,8.0,1.0
+2161,2026-02-15,North Park,Cooking Oil 1L,2.2,1.0
+2162,2026-02-16,North Park,Soap Pack,2.5,5.0
+2163,2026-02-01,East Gate,Jeans,22.0,3.0
+2164,2026-02-04,Central,Charger,9.0,2.0
+2165,2026-02-05,North Park,Headphones,18.0,4.0
+2166,2026-02-06,Central,Rice 5kg,6.5,3.0
+2167,2026-02-03,East Gate,Cooking Oil 1L,2.2,5.0
+2168,2026-02-09,North Park,Soap Pack,2.5,3.0
+2169,2026-02-16,East Gate,Cooking Oil 1L,2.2,4.0
+2170,2026-02-09,Lake View,T-Shirt,8.0,5.0
+2171,2026-02-10,Lake View,Rice 5kg,6.5,3.0
+2172,2026-02-14,Lake View,Rice 5kg,6.5,2.0
+2173,16/02/2026,Central,Rice 5kg,6.5,5.0
+2174,2026-02-10,  LAKE VIEW ,Shampoo,3.8,2.0
+2175,2026-02-07,  LAKE VIEW ,Headphones,18.0,1.0
+2176,2026-02-12,East Gate,Cooking Oil 1L,2.2,3.0
+2177,2026-02-01,Lake View,Charger,9.0,5.0
+2178,2026-02-14,East Gate,Shampoo,3.8,1.0
+2179,2026-02-27,East Gate,Rice 5kg,6.5,5.0
+2180,2026-02-12,Lake View,Shampoo,3.8,5.0
+2181,2026-02-04,North Park,Jeans,22.0,5.0
+2182,2026-02-20,  CENTRAL ,Rice 5kg,6.5,3.0
+2183,2026-02-04,North Park,Rice 5kg,6.5,2.0
+2184,2026-02-06,East Gate,Headphones,18.0,3.0
+2185,05/02/2026,Central,T-Shirt,8.0,1.0
+2186,2026-02-25,North Park,Shampoo,3.8,5.0
+2187,2026-02-28,Lake View,Headphones,18.0,4.0
+2188,2026-02-16,Central,Headphones,18.0,3.0
+2189,2026-02-18,East Gate,Shampoo,3.8,3.0
+2190,2026-02-19,Lake View,T-Shirt,8.0,4.0
+2191,2026-02-18,Central,Rice 5kg,6.5,3.0
+2192,2026-02-16,Central,Shampoo,3.8,5.0
+2193,2026-02-28,Lake View,T-Shirt,8.0,5.0
+2194,2026-02-21,East Gate,Cooking Oil 1L,2.2,5.0
+2195,2026-02-03,East Gate,Charger,9.0,4.0
+2196,2026-02-11,East Gate,Charger,9.0,4.0
+2197,2026-02-28,Central,Shampoo,3.8,2.0
+2198,12/02/2026,Lake View,Soap Pack,2.5,1.0
+2199,2026-02-06,Central,Cooking Oil 1L,2.2,3.0
+2200,2026-02-25,Central,T-Shirt,8.0,5.0
+2201,2026-02-18,Lake View,Rice 5kg,6.5,1.0
+2202,2026-02-16,North Park,Soap Pack,2.5,3.0
+2203,2026-02-12,Lake View,T-Shirt,8.0,1.0
+2204,2026-02-04,  EAST GATE ,T-Shirt,8.0,3.0
+2205,2026-02-11,Central,T-Shirt,8.0,1.0
+2206,2026-02-13,Lake View,Cooking Oil 1L,2.2,4.0
+2207,2026-02-27,East Gate,Headphones,18.0,5.0
+2208,2026-02-09,North Park,Jeans,22.0,4.0
+2209,2026-02-05,Lake View,Headphones,18.0,4.0
+2210,2026-02-12,  NORTH PARK ,Soap Pack,2.5,2.0
+2211,2026-02-28,East Gate,Charger,9.0,3.0
+2212,2026-02-14,Central,Soap Pack,2.5,1.0
+2213,2026-02-11,East Gate,Headphones,18.0,2.0
+2214,19/02/2026,  EAST GATE ,Cooking Oil 1L,2.2,3.0
+2215,2026-02-19,East Gate,Cooking Oil 1L,2.2,4.0
+2216,2026-02-09,North Park,T-Shirt,8.0,1.0
+2217,2026-02-28,Lake View,T-Shirt,8.0,5.0
+2218,2026-02-17,North Park,Jeans,22.0,3.0
+2219,2026-02-02,North Park,Shampoo,3.8,5.0
+2220,2026-02-12,  EAST GATE ,Headphones,18.0,3.0
+2221,2026-02-26,Lake View,Shampoo,3.8,3.0
+2222,2026-02-12,Lake View,T-Shirt,8.0,4.0
+2223,2026-02-16,Central,Charger,9.0,5.0
+2224,2026-02-18,East Gate,T-Shirt,8.0,1.0
+2225,2026-02-20,Lake View,Jeans,22.0,3.0
+2226,25/02/2026,East Gate,Charger,9.0,1.0
+2227,2026-02-05,  CENTRAL ,Charger,9.0,3.0
+2228,2026-02-15,Lake View,Soap Pack,2.5,5.0
+2229,2026-02-15,Lake View,Soap Pack,2.5,5.0
+2230,2026-02-05,Lake View,Cooking Oil 1L,2.2,2.0
+2231,2026-02-19,  CENTRAL ,T-Shirt,8.0,2.0
+2232,04/02/2026,North Park,Charger,9.0,
+2233,2026-02-13,North Park,Soap Pack,,2.0
+2234,2026-02-10,Lake View,Shampoo,3.8,1.0
+2235,2026-02-05,Central,Rice 5kg,6.5,2.0
+2236,2026-02-24,  NORTH PARK ,Soap Pack,2.5,3.0
+2237,2026-02-07,Lake View,Cooking Oil 1L,2.2,3.0
+2238,2026-02-08,Central,Charger,9.0,5.0
+2239,2026-02-24,  EAST GATE ,T-Shirt,8.0,3.0
+2240,2026-02-25,Lake View,Cooking Oil 1L,,2.0
+2241,2026-02-01,Central,Rice 5kg,6.5,4.0
+2242,2026-02-08,Central,Headphones,18.0,4.0
+2243,2026-02-20,East Gate,Charger,9.0,3.0
+2244,2026-02-22,North Park,Headphones,18.0,3.0
+2245,2026-02-28,East Gate,Rice 5kg,6.5,2.0
+2246,2026-02-16,North Park,Rice 5kg,6.5,5.0
+2247,2026-02-01,North Park,Cooking Oil 1L,2.2,5.0
+2248,2026-02-25,  NORTH PARK ,Headphones,18.0,1.0
+2249,2026-02-05,Lake View,Headphones,18.0,2.0
+2250,2026-02-04,Central,Headphones,18.0,2.0
+2251,2026-02-19,North Park,Rice 5kg,6.5,5.0
+2252,2026-02-17,North Park,Cooking Oil 1L,2.2,1.0
+2253,2026-02-02,Central,Charger,9.0,2.0
+2254,2026-02-05,North Park,Charger,9.0,2.0
+2255,2026-02-17,  LAKE VIEW ,Jeans,22.0,3.0
+2256,2026-02-08,Lake View,Rice 5kg,6.5,2.0
+2257,2026-02-20,Central,Rice 5kg,6.5,3.0
+2258,2026-02-12,East Gate,Rice 5kg,6.5,4.0
+2259,2026-02-17,East Gate,Jeans,22.0,5.0
+2260,2026-02-14,Lake View,Headphones,18.0,1.0
+2261,2026-02-11,East Gate,Jeans,22.0,1.0
+2262,2026-02-10,North Park,Shampoo,3.8,1.0
+2263,2026-02-20,East Gate,Headphones,18.0,5.0
+2264,2026-02-15,Lake View,Rice 5kg,6.5,4.0
+2265,2026-02-17,Lake View,Headphones,18.0,3.0
+2266,2026-02-17,Central,Charger,9.0,4.0
+2267,2026-02-06,Lake View,Jeans,22.0,3.0
+2268,2026-02-26,East Gate,Charger,9.0,2.0
+2269,2026-02-16,East Gate,T-Shirt,8.0,3.0
+2270,2026-02-21,North Park,Soap Pack,2.5,4.0
+2271,2026-02-25,Central,Shampoo,3.8,1.0
+2272,2026-02-26,Lake View,Charger,9.0,4.0
+2273,2026-02-19,  CENTRAL ,Jeans,22.0,3.0
+2274,23/02/2026,Central,Cooking Oil 1L,2.2,1.0
+2275,2026-02-14,Lake View,Charger,9.0,2.0
+2276,2026-02-21,East Gate,Rice 5kg,6.5,
+2277,2026-02-10,North Park,T-Shirt,8.0,2.0
+2278,2026-02-20,North Park,Cooking Oil 1L,2.2,2.0
+2279,2026-02-03,North Park,Jeans,,4.0
+2280,2026-02-26,North Park,Soap Pack,2.5,3.0
+2281,07/02/2026,Central,Soap Pack,2.5,3.0
+2282,19/02/2026,  LAKE VIEW ,Jeans,22.0,4.0
+2283,2026-02-01,Lake View,Headphones,18.0,1.0
+2284,2026-02-05,North Park,Soap Pack,2.5,2.0
+2285,2026-02-28,North Park,Charger,9.0,1.0
+2286,2026-02-24,East Gate,Soap Pack,2.5,5.0
+2287,2026-02-07,Central,Cooking Oil 1L,2.2,1.0
+2288,2026-02-04,Central,Rice 5kg,6.5,5.0
+2289,2026-02-23,Central,Cooking Oil 1L,2.2,1.0
+2290,2026-02-28,East Gate,Jeans,22.0,2.0
+2291,2026-02-05,North Park,T-Shirt,8.0,4.0
+2292,2026-02-19,  CENTRAL ,Shampoo,3.8,5.0
+2293,2026-02-08,East Gate,Soap Pack,2.5,1.0
+2294,2026-02-21,Central,Headphones,18.0,2.0
+2295,2026-02-12,North Park,T-Shirt,8.0,5.0
+2296,2026-02-04,  CENTRAL ,Rice 5kg,6.5,2.0
+2297,10/02/2026,Lake View,Rice 5kg,6.5,2.0
+2298,2026-02-16,Lake View,Soap Pack,2.5,4.0
+2299,2026-02-23,  EAST GATE ,Soap Pack,2.5,1.0
+2300,2026-02-01,North Park,Headphones,18.0,5.0
+2301,2026-02-27,  NORTH PARK ,T-Shirt,8.0,5.0
+2302,2026-02-19,East Gate,Headphones,18.0,5.0
+2303,2026-02-25,East Gate,T-Shirt,8.0,2.0
+2304,2026-02-27,  CENTRAL ,Shampoo,3.8,1.0
+2305,2026-02-05,Lake View,Jeans,22.0,
+2306,2026-02-03,East Gate,T-Shirt,8.0,2.0
+2307,22/02/2026,Lake View,Jeans,22.0,5.0
+2308,2026-02-06,Lake View,Cooking Oil 1L,2.2,4.0
+2309,2026-02-05,Central,Jeans,22.0,5.0
+2310,2026-02-14,Central,Shampoo,3.8,4.0
+2311,2026-02-26,Central,Headphones,18.0,4.0
+2312,2026-02-23,Central,Headphones,18.0,1.0
+2313,2026-02-15,East Gate,T-Shirt,8.0,1.0
+2314,2026-02-06,Lake View,Charger,9.0,1.0
+2315,2026-02-10,East Gate,T-Shirt,8.0,3.0
+2316,2026-02-20,North Park,Rice 5kg,6.5,2.0
+2317,2026-02-05,East Gate,T-Shirt,8.0,5.0
+2318,2026-02-15,Central,Headphones,18.0,1.0
+2319,2026-02-01,East Gate,Rice 5kg,6.5,5.0
+2320,2026-02-10,Central,Rice 5kg,6.5,4.0
+2321,2026-02-07,Central,Shampoo,3.8,1.0
+2322,2026-02-20,Central,Headphones,18.0,1.0
+2323,2026-02-26,East Gate,T-Shirt,8.0,2.0
+2324,2026-02-05,  NORTH PARK ,Charger,9.0,
+2325,2026-02-23,North Park,Headphones,18.0,2.0
+2326,2026-02-19,North Park,T-Shirt,8.0,3.0
+2327,2026-02-28,East Gate,Jeans,,1.0
+2328,2026-02-26,North Park,Shampoo,3.8,1.0
+2329,2026-02-03,Central,Rice 5kg,6.5,
+2330,2026-02-21,North Park,Soap Pack,2.5,5.0
+2331,2026-02-17,North Park,T-Shirt,8.0,2.0
+2332,2026-02-04,Lake View,Cooking Oil 1L,2.2,5.0
+2333,2026-02-08,East Gate,Cooking Oil 1L,2.2,2.0
+2334,2026-02-26,Central,Rice 5kg,6.5,2.0
+2335,2026-02-16,East Gate,Jeans,22.0,1.0
+2336,2026-02-10,Central,Charger,9.0,3.0
+2337,2026-02-09,Lake View,Headphones,18.0,3.0
+2338,2026-02-24,North Park,Soap Pack,2.5,4.0
+2339,2026-02-08,  NORTH PARK ,T-Shirt,8.0,1.0
+2340,2026-02-05,North Park,Charger,9.0,1.0
+2341,2026-02-17,North Park,T-Shirt,8.0,3.0
+2342,2026-02-28,East Gate,Shampoo,3.8,1.0
+2343,2026-02-06,  EAST GATE ,Shampoo,3.8,1.0
+2344,2026-02-08,East Gate,Jeans,22.0,4.0
+2345,2026-02-14,North Park,Soap Pack,2.5,5.0
+2346,2026-02-06,Lake View,Headphones,18.0,3.0
+2347,2026-02-19,North Park,Headphones,18.0,1.0
+2348,2026-02-08,East Gate,Rice 5kg,6.5,5.0
+2349,2026-02-04,Lake View,Jeans,22.0,3.0
+2350,2026-02-08,North Park,Shampoo,3.8,4.0
+2351,2026-02-27,North Park,T-Shirt,8.0,1.0
+2352,2026-02-27,North Park,Shampoo,3.8,3.0
+2353,2026-02-15,Lake View,Shampoo,3.8,1.0
+2354,12/02/2026,  LAKE VIEW ,Shampoo,3.8,4.0
+2355,23/02/2026,North Park,Rice 5kg,6.5,2.0
+2356,2026-02-06,East Gate,Headphones,18.0,5.0
+2357,2026-02-19,East Gate,Cooking Oil 1L,2.2,1.0
+2358,2026-02-20,North Park,Soap Pack,2.5,
+2359,2026-02-20,East Gate,Cooking Oil 1L,2.2,1.0
+2360,2026-02-07,Central,Cooking Oil 1L,2.2,4.0
+2361,21/02/2026,East Gate,Shampoo,3.8,3.0
+2362,2026-02-18,North Park,Charger,9.0,5.0
+2363,2026-02-25,Lake View,Charger,9.0,4.0
+2364,2026-02-05,North Park,Soap Pack,2.5,2.0
+2365,18/02/2026,North Park,T-Shirt,8.0,1.0
+2366,2026-02-24,North Park,Charger,9.0,3.0
+2367,2026-02-08,Lake View,Cooking Oil 1L,2.2,3.0
+2368,2026-02-21,Central,Charger,9.0,1.0
+2369,2026-02-03,East Gate,Rice 5kg,6.5,3.0
+2370,2026-02-21,East Gate,Cooking Oil 1L,2.2,2.0
+2371,2026-02-17,Lake View,Shampoo,3.8,2.0
+2372,2026-02-06,Lake View,Rice 5kg,6.5,1.0
+2373,2026-02-02,Lake View,Headphones,18.0,2.0
+2374,2026-02-21,Central,Headphones,18.0,2.0
+2375,2026-02-07,Lake View,Soap Pack,2.5,1.0
+2376,2026-02-14,Central,Headphones,18.0,3.0
+2377,2026-02-02,Lake View,Headphones,18.0,2.0
+2378,2026-02-27,North Park,Headphones,18.0,1.0
+2379,16/02/2026,Lake View,Headphones,18.0,3.0
+2380,2026-02-27,East Gate,T-Shirt,8.0,1.0
+2381,2026-02-05,  CENTRAL ,Rice 5kg,6.5,5.0
+2382,2026-02-06,Lake View,Charger,9.0,3.0
+2383,2026-02-18,North Park,T-Shirt,8.0,5.0
+2384,2026-02-17,North Park,Charger,9.0,5.0
+2385,2026-02-23,Lake View,Charger,9.0,5.0
+2386,2026-02-26,East Gate,Cooking Oil 1L,2.2,3.0
+2387,2026-02-24,Central,Soap Pack,2.5,3.0
+2388,2026-02-04,East Gate,Cooking Oil 1L,2.2,4.0
+2389,2026-02-09,East Gate,Rice 5kg,6.5,1.0
+2390,2026-02-26,Lake View,Charger,9.0,5.0
+2391,2026-02-16,Lake View,Charger,9.0,2.0
+2392,25/02/2026,North Park,Charger,9.0,1.0
+2393,16/02/2026,  CENTRAL ,Charger,9.0,2.0
+2394,2026-02-02,Lake View,Jeans,22.0,2.0
+2395,2026-02-14,East Gate,T-Shirt,8.0,1.0
+2396,2026-02-24,Central,Charger,,4.0
+2397,2026-02-19,Lake View,T-Shirt,8.0,1.0
+2398,2026-02-04,Lake View,Jeans,22.0,5.0
+2399,2026-02-06,East Gate,Cooking Oil 1L,2.2,3.0
+2400,2026-02-24,North Park,Jeans,22.0,4.0
+2401,2026-02-28,North Park,Headphones,18.0,2.0
+2402,2026-02-22,North Park,Jeans,22.0,1.0
+2403,2026-02-03,  EAST GATE ,Soap Pack,2.5,1.0
+2404,18/02/2026,East Gate,Cooking Oil 1L,2.2,4.0
+2405,24/02/2026,  NORTH PARK ,Rice 5kg,6.5,4.0
+2406,2026-02-18,East Gate,Jeans,22.0,2.0
+2407,2026-02-17,Lake View,Jeans,22.0,2.0
+2408,2026-02-14,North Park,Headphones,18.0,5.0
+2409,2026-02-07,Central,Charger,9.0,5.0
+2410,08/02/2026,Lake View,Soap Pack,2.5,3.0
+2411,21/02/2026,Lake View,Headphones,18.0,2.0
+2412,2026-02-02,East Gate,Jeans,22.0,2.0
+2413,2026-02-03,Lake View,Shampoo,3.8,3.0
+2414,12/02/2026,Central,Headphones,18.0,
+2415,2026-02-22,Lake View,Rice 5kg,6.5,1.0
+2416,2026-02-19,Lake View,T-Shirt,8.0,1.0
+2417,2026-02-17,North Park,Charger,,3.0
+2418,2026-02-15,North Park,Jeans,22.0,4.0
+2419,2026-02-04,East Gate,Charger,9.0,
+2420,2026-02-10,Lake View,Rice 5kg,6.5,3.0
+2421,03/02/2026,Lake View,T-Shirt,8.0,1.0
+2422,2026-02-22,  NORTH PARK ,Headphones,18.0,2.0
+2423,2026-02-22,North Park,Jeans,22.0,4.0
+2424,2026-02-08,Lake View,Charger,9.0,2.0
+2425,2026-02-09,East Gate,Soap Pack,2.5,2.0
+2426,2026-02-09,Lake View,Jeans,22.0,5.0
+2427,2026-02-25,Lake View,Soap Pack,2.5,1.0
+2428,2026-02-14,Central,Headphones,18.0,1.0
+2429,2026-02-22,  EAST GATE ,Rice 5kg,6.5,5.0
+2430,2026-02-13,Central,Shampoo,3.8,3.0
+2431,20/02/2026,  EAST GATE ,Rice 5kg,6.5,1.0
+2432,2026-02-15,North Park,Jeans,22.0,3.0
+2433,2026-02-08,East Gate,Cooking Oil 1L,2.2,3.0
+2434,2026-02-25,East Gate,Shampoo,3.8,2.0
+2435,2026-02-20,  EAST GATE ,Headphones,18.0,3.0
+2436,2026-02-22,East Gate,Shampoo,3.8,4.0
+2437,2026-02-27,  LAKE VIEW ,Cooking Oil 1L,2.2,2.0
+2438,2026-02-07,East Gate,Rice 5kg,6.5,5.0
+2439,2026-02-03,Central,Cooking Oil 1L,2.2,3.0
+2440,2026-02-17,Central,Charger,9.0,5.0
+2441,2026-02-10,Lake View,T-Shirt,8.0,1.0
+2442,2026-02-13,East Gate,Charger,,2.0
+2443,2026-02-07,East Gate,Cooking Oil 1L,2.2,4.0
+2444,2026-02-12,Lake View,Shampoo,3.8,5.0
+2445,2026-02-12,Lake View,Cooking Oil 1L,2.2,2.0
+2446,10/02/2026,Lake View,Soap Pack,2.5,5.0
+2447,2026-02-21,East Gate,T-Shirt,8.0,1.0
+2448,2026-02-17,East Gate,Headphones,18.0,3.0
+2449,2026-02-14,Central,Shampoo,3.8,2.0
+2450,2026-02-04,Lake View,Headphones,18.0,3.0
+2451,2026-02-16,North Park,Jeans,22.0,5.0
+2452,2026-02-05,East Gate,Shampoo,3.8,4.0
+2453,2026-02-09,Lake View,Charger,,4.0
+2454,2026-02-12,  EAST GATE ,Soap Pack,2.5,2.0
+2455,2026-02-04,  NORTH PARK ,Cooking Oil 1L,2.2,5.0
+2456,2026-02-11,Lake View,Charger,9.0,3.0
+2457,2026-02-08,Central,Charger,9.0,4.0
+2458,2026-02-24,East Gate,Rice 5kg,6.5,4.0
+2459,2026-02-25,Central,Charger,9.0,4.0
+2460,2026-02-01,North Park,Charger,9.0,4.0
+2461,2026-02-17,East Gate,Headphones,18.0,3.0
+2462,2026-02-18,East Gate,Shampoo,3.8,4.0
+2463,2026-02-11,North Park,Jeans,22.0,5.0
+2464,2026-02-14,North Park,T-Shirt,8.0,2.0
+2465,2026-02-23,Central,T-Shirt,8.0,3.0
+2466,2026-02-11,East Gate,T-Shirt,8.0,1.0
+2467,2026-02-02,Central,Jeans,22.0,2.0
+2468,2026-02-11,Central,T-Shirt,8.0,4.0
+2469,08/02/2026,  NORTH PARK ,Jeans,22.0,4.0
+2470,2026-02-11,Central,T-Shirt,8.0,2.0
+2471,2026-02-07,Central,Rice 5kg,6.5,3.0
+2472,2026-02-05,  LAKE VIEW ,Rice 5kg,6.5,5.0
+2473,2026-02-28,Lake View,Charger,9.0,1.0
+2474,2026-02-04,  NORTH PARK ,Charger,9.0,1.0
+2475,2026-02-20,East Gate,T-Shirt,8.0,
+2476,2026-02-21,  LAKE VIEW ,Cooking Oil 1L,2.2,4.0
+2477,2026-02-18,Central,Headphones,18.0,2.0
+2478,2026-02-26,Lake View,Cooking Oil 1L,2.2,5.0
+2479,2026-02-01,Lake View,Soap Pack,2.5,5.0
+2480,09/02/2026,  EAST GATE ,Shampoo,3.8,3.0
+2481,2026-02-06,Central,Rice 5kg,6.5,2.0
+2482,2026-02-17,Central,Headphones,18.0,1.0
+2483,2026-02-18,North Park,T-Shirt,8.0,5.0
+2484,2026-02-26,North Park,Shampoo,3.8,5.0
+2485,2026-02-11,East Gate,T-Shirt,8.0,3.0
+2486,2026-02-07,Lake View,Rice 5kg,6.5,3.0
+2487,2026-02-26,Lake View,Soap Pack,2.5,4.0
+2488,2026-02-19,Lake View,T-Shirt,8.0,4.0
+2489,22/02/2026,East Gate,Shampoo,3.8,1.0
+2490,2026-02-13,North Park,Headphones,18.0,4.0
+2491,13/02/2026,Central,Cooking Oil 1L,2.2,5.0
+2492,2026-02-11,Central,Cooking Oil 1L,2.2,4.0
+2493,2026-02-21,North Park,T-Shirt,8.0,3.0
+2494,2026-02-06,  LAKE VIEW ,Charger,9.0,3.0
+2495,2026-02-28,North Park,Soap Pack,2.5,2.0
+2496,2026-02-05,North Park,Rice 5kg,6.5,4.0
+2497,2026-02-13,North Park,Charger,9.0,2.0
+2498,2026-02-09,East Gate,Soap Pack,2.5,2.0
+2499,2026-02-18,  EAST GATE ,Cooking Oil 1L,2.2,2.0
+2500,2026-02-20,  CENTRAL ,T-Shirt,8.0,2.0
+2501,2026-02-26,Central,Shampoo,3.8,2.0
+2502,2026-02-23,Central,Charger,9.0,1.0
+2503,2026-02-07,East Gate,Shampoo,3.8,4.0
+2504,2026-02-06,North Park,T-Shirt,8.0,3.0
+2505,2026-02-25,East Gate,T-Shirt,8.0,5.0
+2506,2026-02-14,  LAKE VIEW ,Cooking Oil 1L,2.2,1.0
+2507,2026-02-03,Lake View,Soap Pack,2.5,4.0
+2508,2026-02-24,North Park,Rice 5kg,6.5,1.0
+2509,2026-02-19,North Park,Jeans,22.0,3.0
+2510,2026-02-01,Central,Headphones,18.0,3.0
+2511,2026-02-22,Lake View,Charger,9.0,3.0
+2512,2026-02-18,  NORTH PARK ,Shampoo,3.8,4.0
+2513,2026-02-18,North Park,Shampoo,3.8,5.0
+2514,2026-02-25,Central,T-Shirt,8.0,2.0
+2515,2026-02-14,East Gate,Jeans,22.0,5.0
+2516,13/02/2026,East Gate,Charger,9.0,1.0
+2517,2026-02-18,North Park,Rice 5kg,6.5,2.0
+2518,2026-02-06,Lake View,Cooking Oil 1L,2.2,2.0
+2519,2026-02-05,East Gate,Shampoo,3.8,5.0
+2520,2026-02-24,Lake View,Shampoo,3.8,
+2521,2026-02-07,Lake View,Soap Pack,2.5,2.0
+2522,2026-02-15,North Park,Headphones,18.0,3.0
+2523,08/02/2026,Lake View,Rice 5kg,6.5,5.0
+2524,2026-02-07,Lake View,Headphones,18.0,3.0
+2525,2026-02-17,Lake View,T-Shirt,8.0,5.0
+2526,2026-02-23,Lake View,T-Shirt,8.0,4.0
+2527,2026-02-13,  LAKE VIEW ,Jeans,22.0,4.0
+2528,2026-02-04,Central,Rice 5kg,6.5,4.0
+2529,2026-02-07,  EAST GATE ,Jeans,22.0,1.0
+2530,2026-02-05,East Gate,Cooking Oil 1L,2.2,3.0
+2531,2026-02-25,Central,T-Shirt,8.0,3.0
+2532,09/02/2026,  NORTH PARK ,Jeans,22.0,2.0
+2533,2026-02-11,East Gate,T-Shirt,8.0,1.0
+2534,2026-02-02,  NORTH PARK ,Shampoo,3.8,1.0
+2535,13/02/2026,East Gate,Soap Pack,2.5,4.0
+2536,2026-02-26,East Gate,Soap Pack,2.5,4.0
+2537,2026-02-12,East Gate,Rice 5kg,6.5,2.0
+2538,2026-02-19,Central,Jeans,22.0,4.0
+2539,2026-02-06,North Park,Rice 5kg,6.5,
+2540,2026-02-05,Lake View,Soap Pack,2.5,5.0
+2541,2026-02-21,East Gate,Jeans,22.0,5.0
+2542,2026-02-02,Central,Rice 5kg,6.5,5.0
+2543,2026-02-13,  NORTH PARK ,Charger,9.0,1.0
+2544,2026-02-09,Central,Soap Pack,2.5,4.0
+2545,2026-02-01,East Gate,Rice 5kg,6.5,2.0
+2546,2026-02-15,East Gate,Jeans,22.0,3.0
+2547,27/02/2026,Central,T-Shirt,8.0,4.0
+2548,2026-02-02,  CENTRAL ,Jeans,22.0,4.0
+2549,2026-02-23,  NORTH PARK ,Headphones,18.0,3.0
+2550,2026-02-16,East Gate,Soap Pack,2.5,5.0
+2551,2026-02-21,North Park,Headphones,18.0,1.0
+2552,2026-02-03,North Park,Shampoo,3.8,1.0
+2553,25/02/2026,North Park,T-Shirt,8.0,1.0
+2554,2026-02-01,Lake View,Cooking Oil 1L,2.2,5.0
+2555,2026-02-26,North Park,T-Shirt,8.0,3.0
+2556,2026-02-19,  CENTRAL ,Shampoo,3.8,3.0
+2557,2026-02-10,East Gate,Jeans,22.0,
+2558,2026-02-01,North Park,Headphones,18.0,3.0
+2559,2026-02-18,North Park,Headphones,18.0,3.0
+2560,2026-02-03,Lake View,Charger,9.0,1.0
+2561,2026-02-18,Lake View,Rice 5kg,6.5,1.0
+2562,2026-02-22,Central,Cooking Oil 1L,2.2,5.0
+2563,2026-02-08,  CENTRAL ,Charger,9.0,3.0
+2564,07/02/2026,Central,Soap Pack,2.5,1.0
+2565,2026-02-07,East Gate,Rice 5kg,6.5,2.0
+2566,2026-02-07,Lake View,Shampoo,3.8,2.0
+2567,2026-02-04,East Gate,Headphones,18.0,2.0
+2568,2026-02-07,Lake View,Shampoo,3.8,2.0
+2569,2026-02-19,North Park,Rice 5kg,6.5,4.0
+2570,2026-02-09,Lake View,Jeans,22.0,1.0
+2571,2026-02-22,Lake View,Cooking Oil 1L,2.2,2.0
+2572,2026-02-23,North Park,Shampoo,3.8,3.0
+2573,2026-02-22,East Gate,Rice 5kg,6.5,3.0
+2574,2026-02-16,East Gate,T-Shirt,8.0,5.0
+2575,2026-02-09,East Gate,Soap Pack,2.5,5.0
+2576,2026-02-27,East Gate,Headphones,18.0,2.0
+2577,2026-02-06,North Park,Shampoo,3.8,3.0
+2578,2026-02-14,Central,Cooking Oil 1L,2.2,
+2579,2026-02-13,North Park,Cooking Oil 1L,2.2,4.0
+2580,2026-02-21,Lake View,Cooking Oil 1L,2.2,1.0
+2581,2026-02-16,East Gate,Soap Pack,2.5,1.0
+2582,23/02/2026,  NORTH PARK ,Rice 5kg,6.5,4.0
+2583,2026-02-26,North Park,Soap Pack,2.5,1.0
+2584,2026-02-11,North Park,Headphones,18.0,3.0
+2585,2026-02-25,East Gate,Headphones,18.0,1.0
+2586,2026-02-05,Central,Jeans,22.0,4.0
+2587,2026-02-26,  NORTH PARK ,Charger,9.0,4.0
+2588,2026-02-05,  CENTRAL ,Headphones,18.0,3.0
+2589,2026-02-24,East Gate,Jeans,22.0,5.0
+2590,2026-02-11,North Park,Headphones,18.0,3.0
+2591,2026-02-28,Central,Rice 5kg,6.5,1.0
+2592,2026-02-04,North Park,Headphones,18.0,
+2593,2026-02-14,  CENTRAL ,Shampoo,3.8,2.0
+2594,26/02/2026,North Park,Jeans,22.0,2.0
+2595,2026-02-02,East Gate,Charger,9.0,2.0
+2596,2026-02-08,Lake View,Soap Pack,2.5,2.0
+2597,2026-02-03,East Gate,Rice 5kg,6.5,3.0
+2598,2026-02-09,Lake View,Shampoo,3.8,1.0
+2599,2026-02-11,East Gate,Soap Pack,2.5,4.0
+2600,2026-02-18,North Park,Charger,9.0,2.0
+2601,2026-02-08,East Gate,Charger,9.0,4.0
+2602,2026-02-05,Central,T-Shirt,8.0,3.0
+2603,2026-02-05,North Park,Charger,9.0,5.0
+2604,2026-02-27,Lake View,Soap Pack,2.5,3.0
+2605,2026-02-27,North Park,Soap Pack,2.5,2.0
+2606,2026-02-07,North Park,Headphones,18.0,3.0
+2607,06/02/2026,Central,Jeans,22.0,4.0
+2608,2026-02-02,Central,T-Shirt,8.0,3.0
+2609,2026-02-27,Lake View,Soap Pack,2.5,3.0
+2610,2026-02-20,  EAST GATE ,Jeans,22.0,3.0
+2611,2026-02-22,Central,Headphones,18.0,2.0
+2612,09/02/2026,  NORTH PARK ,Soap Pack,2.5,2.0
+2613,2026-02-18,East Gate,Rice 5kg,6.5,5.0
+2614,2026-02-02,East Gate,Rice 5kg,,4.0
+2615,2026-02-19,Central,Cooking Oil 1L,2.2,1.0
+2616,2026-02-17,Lake View,Soap Pack,2.5,5.0
+2617,2026-02-10,Central,T-Shirt,8.0,4.0
+2618,2026-02-20,Central,Headphones,18.0,1.0
+2619,2026-02-19,Central,Cooking Oil 1L,2.2,4.0
+2620,13/02/2026,Lake View,Headphones,18.0,3.0
+2621,2026-02-06,Central,Jeans,22.0,5.0
+2622,2026-02-01,North Park,Rice 5kg,6.5,3.0
+2623,2026-02-27,Central,Shampoo,3.8,3.0
+2624,2026-02-08,North Park,Shampoo,3.8,2.0
+2625,2026-02-09,Lake View,Charger,9.0,2.0
+2626,2026-02-20,North Park,Charger,9.0,4.0
+2627,2026-02-08,  NORTH PARK ,Headphones,18.0,5.0
+2628,2026-02-11,Lake View,T-Shirt,8.0,5.0
+2629,2026-02-20,  LAKE VIEW ,Soap Pack,,4.0
+2630,2026-02-17,Central,Shampoo,3.8,4.0
+2631,2026-02-19,East Gate,Headphones,18.0,3.0
+2632,2026-02-01,East Gate,Rice 5kg,6.5,2.0
+2633,2026-02-13,Lake View,Shampoo,3.8,4.0
+2634,2026-02-14,Lake View,Cooking Oil 1L,2.2,2.0
+2635,2026-02-18,Lake View,Soap Pack,,2.0
+2636,05/02/2026,North Park,Shampoo,3.8,5.0
+2637,2026-02-05,North Park,Cooking Oil 1L,2.2,3.0
+2638,2026-02-22,North Park,Soap Pack,2.5,2.0
+2639,2026-02-19,Central,Headphones,18.0,5.0
+2640,2026-02-23,  EAST GATE ,T-Shirt,8.0,
+2641,2026-02-08,North Park,Headphones,18.0,2.0
+2642,2026-02-28,North Park,Charger,9.0,3.0
+2643,2026-02-08,East Gate,Charger,9.0,3.0
+2644,2026-02-19,Lake View,Shampoo,3.8,4.0
+2645,2026-02-05,Lake View,Charger,9.0,5.0
+2646,2026-02-26,  CENTRAL ,Charger,9.0,3.0
+2647,2026-02-10,North Park,Charger,9.0,4.0
+2648,2026-02-23,Lake View,Shampoo,3.8,3.0
+2649,2026-02-10,North Park,Cooking Oil 1L,2.2,
+2650,2026-02-23,Central,T-Shirt,8.0,3.0
+2651,2026-02-13,East Gate,Charger,9.0,2.0
+2652,02/02/2026,North Park,Charger,9.0,
+2653,06/02/2026,Lake View,T-Shirt,8.0,5.0
+2654,2026-02-20,North Park,Cooking Oil 1L,2.2,4.0
+2655,2026-02-06,Lake View,Soap Pack,2.5,1.0
+2656,08/02/2026,East Gate,Jeans,22.0,1.0
+2657,2026-02-16,East Gate,T-Shirt,8.0,3.0
+2658,2026-02-08,Central,Shampoo,3.8,5.0
+2659,2026-02-04,Lake View,Shampoo,3.8,3.0
+2660,2026-02-18,East Gate,Rice 5kg,6.5,3.0
+2661,2026-02-20,Lake View,Shampoo,3.8,4.0
+2662,2026-02-21,Central,Jeans,22.0,3.0
+2663,2026-02-27,Central,Cooking Oil 1L,2.2,5.0
+2664,2026-02-04,Central,Charger,9.0,4.0
+2665,2026-02-12,Central,Rice 5kg,6.5,
+2666,2026-02-07,  EAST GATE ,T-Shirt,8.0,4.0
+2667,2026-02-26,East Gate,Soap Pack,2.5,4.0
+2668,2026-02-16,  LAKE VIEW ,Headphones,18.0,1.0
+2669,2026-02-03,Lake View,Charger,9.0,3.0
+2670,2026-02-20,East Gate,T-Shirt,8.0,1.0
+2671,2026-02-02,North Park,Jeans,22.0,3.0
+2672,2026-02-08,  NORTH PARK ,Jeans,22.0,
+2673,2026-02-21,Lake View,T-Shirt,8.0,3.0
+2674,2026-02-15,  NORTH PARK ,Cooking Oil 1L,2.2,2.0
+2675,2026-02-22,Central,Soap Pack,2.5,1.0
+2676,2026-02-16,Lake View,Cooking Oil 1L,2.2,1.0
+2677,2026-02-24,East Gate,Soap Pack,2.5,3.0
+2678,2026-02-16,Central,T-Shirt,8.0,1.0
+2679,02/02/2026,  CENTRAL ,Cooking Oil 1L,2.2,5.0
+2680,2026-02-02,North Park,Cooking Oil 1L,2.2,4.0
+2681,2026-02-22,East Gate,Headphones,18.0,4.0
+2682,2026-02-02,Lake View,Soap Pack,2.5,1.0
+2683,2026-02-11,Lake View,Cooking Oil 1L,2.2,4.0
+2684,2026-02-01,Lake View,Jeans,22.0,4.0
+2685,2026-02-09,North Park,Jeans,22.0,2.0
+2686,2026-02-17,Lake View,Headphones,18.0,1.0
+2687,2026-02-05,Central,Headphones,18.0,3.0
+2688,2026-02-14,Central,Charger,9.0,4.0
+2689,2026-02-28,  EAST GATE ,T-Shirt,8.0,1.0
+2690,2026-02-02,  LAKE VIEW ,Shampoo,3.8,1.0
+2691,02/02/2026,Central,Headphones,18.0,2.0
+2692,2026-02-08,  NORTH PARK ,Shampoo,3.8,3.0
+2693,2026-02-24,Central,Shampoo,3.8,3.0
+2694,2026-02-12,Lake View,Headphones,18.0,3.0
+2695,18/02/2026,East Gate,Charger,9.0,2.0
+2696,2026-02-01,North Park,Shampoo,3.8,1.0
+2697,21/02/2026,North Park,Jeans,22.0,1.0
+2698,02/02/2026,Central,Charger,9.0,1.0
+2699,20/02/2026,North Park,Headphones,18.0,4.0
+2700,2026-02-05,  NORTH PARK ,Rice 5kg,6.5,
+2701,25/02/2026,  CENTRAL ,Jeans,22.0,3.0
+2702,2026-02-09,North Park,Cooking Oil 1L,2.2,1.0
+2703,06/02/2026,East Gate,Headphones,18.0,3.0
+2704,2026-02-10,East Gate,Rice 5kg,6.5,5.0
+2705,01/02/2026,North Park,Charger,9.0,2.0
+2706,2026-02-05,East Gate,Cooking Oil 1L,2.2,3.0
+2707,2026-02-17,Central,Soap Pack,,3.0
+2708,2026-02-09,East Gate,Cooking Oil 1L,2.2,2.0
+2709,2026-02-10,North Park,Headphones,18.0,3.0
+2710,2026-02-23,  LAKE VIEW ,Soap Pack,2.5,3.0
+2711,2026-02-04,Central,Jeans,22.0,3.0
+2712,2026-02-12,East Gate,Rice 5kg,6.5,4.0
+2713,2026-02-06,North Park,Soap Pack,2.5,3.0
+2714,2026-02-14,East Gate,Charger,9.0,
+2715,2026-02-10,Central,Charger,9.0,1.0
+2716,2026-02-02,Lake View,Cooking Oil 1L,2.2,3.0
+2717,2026-02-02,Central,Soap Pack,2.5,5.0
+2718,2026-02-24,East Gate,Soap Pack,2.5,1.0
+2719,02/02/2026,North Park,T-Shirt,8.0,1.0
+2720,2026-02-22,Lake View,T-Shirt,8.0,4.0
+2721,26/02/2026,East Gate,Rice 5kg,6.5,3.0
+2722,2026-02-14,  LAKE VIEW ,Headphones,18.0,2.0
+2723,09/02/2026,  CENTRAL ,Cooking Oil 1L,2.2,2.0
+2724,2026-02-22,Central,Shampoo,3.8,4.0
+2725,2026-02-28,Central,Headphones,18.0,3.0
+2726,2026-02-04,  EAST GATE ,Jeans,22.0,4.0
+2727,2026-02-28,East Gate,Soap Pack,2.5,
+2728,2026-02-27,North Park,Charger,9.0,3.0
+2729,2026-02-04,East Gate,Soap Pack,2.5,5.0
+2730,02/02/2026,Central,T-Shirt,8.0,2.0
+2731,2026-02-21,Lake View,Cooking Oil 1L,2.2,2.0
+2732,2026-02-03,  NORTH PARK ,Cooking Oil 1L,2.2,1.0
+2733,2026-02-17,Central,Soap Pack,2.5,4.0
+2734,2026-02-02,North Park,T-Shirt,8.0,1.0
+2735,2026-02-20,North Park,Headphones,18.0,2.0
+2736,2026-02-07,North Park,Soap Pack,2.5,4.0
+2737,03/02/2026,Central,Charger,9.0,1.0
+2738,2026-02-02,  NORTH PARK ,T-Shirt,8.0,5.0
+2739,2026-02-06,Central,Rice 5kg,6.5,3.0
+2740,2026-02-16,  EAST GATE ,Jeans,22.0,2.0
+2741,2026-02-03,North Park,T-Shirt,8.0,3.0
+2742,2026-02-23,Central,Soap Pack,2.5,4.0
+2743,2026-02-17,Lake View,Soap Pack,2.5,3.0
+2744,2026-02-09,East Gate,Shampoo,3.8,5.0
+2745,2026-02-28,North Park,T-Shirt,8.0,5.0
+2746,19/02/2026,East Gate,T-Shirt,8.0,2.0
+2747,2026-02-19,Lake View,Soap Pack,2.5,4.0
+2748,2026-02-05,Lake View,Shampoo,3.8,2.0
+2749,2026-02-20,North Park,Soap Pack,2.5,5.0
+2750,2026-02-16,Central,Soap Pack,2.5,2.0
+2751,2026-02-28,North Park,Soap Pack,2.5,2.0
+2752,2026-02-14,East Gate,Shampoo,3.8,4.0
+2753,2026-02-19,East Gate,T-Shirt,8.0,4.0
+2754,2026-02-10,East Gate,Cooking Oil 1L,2.2,1.0
+2755,2026-02-02,East Gate,T-Shirt,8.0,3.0
+2756,2026-02-04,North Park,Rice 5kg,6.5,2.0
+2757,2026-02-25,North Park,Soap Pack,2.5,4.0
+2758,2026-02-21,  EAST GATE ,Headphones,18.0,3.0
+2759,2026-02-11,Lake View,Headphones,18.0,5.0
+2760,2026-02-20,North Park,Jeans,22.0,5.0
+2761,2026-02-01,  NORTH PARK ,Jeans,22.0,4.0
+2762,2026-02-02,East Gate,Rice 5kg,6.5,4.0
+2763,2026-02-15,Central,Shampoo,3.8,5.0
+2764,2026-02-18,Central,Jeans,22.0,1.0
+2765,2026-02-27,Lake View,Headphones,18.0,4.0
+2766,2026-02-22,  CENTRAL ,T-Shirt,8.0,4.0
+2767,2026-02-08,Central,Headphones,18.0,1.0
+2768,2026-02-23,East Gate,Shampoo,3.8,5.0
+2769,2026-02-14,North Park,Cooking Oil 1L,2.2,4.0
+2770,2026-02-24,Lake View,Rice 5kg,6.5,2.0
+2771,2026-02-05,  NORTH PARK ,T-Shirt,8.0,3.0
+2772,2026-02-01,Central,Jeans,22.0,3.0
+2773,2026-02-02,Central,Shampoo,3.8,5.0
+2774,28/02/2026,East Gate,Headphones,18.0,5.0
+2775,2026-02-03,Central,Jeans,,5.0
+2776,2026-02-27,  LAKE VIEW ,Shampoo,3.8,4.0
+2777,2026-02-21,North Park,Cooking Oil 1L,2.2,1.0
+2778,2026-02-05,North Park,Jeans,22.0,5.0
+2779,2026-02-25,East Gate,Jeans,22.0,1.0
+2780,2026-02-05,Lake View,Cooking Oil 1L,2.2,1.0
+2781,2026-02-05,Lake View,Shampoo,3.8,1.0
+2782,2026-02-17,North Park,Soap Pack,2.5,5.0
+2783,2026-02-09,North Park,T-Shirt,8.0,3.0
+2784,2026-02-09,Lake View,Cooking Oil 1L,,2.0
+2785,2026-02-06,Central,Charger,9.0,1.0
+2786,2026-02-18,Central,Soap Pack,2.5,3.0
+2787,2026-02-01,Lake View,Soap Pack,2.5,4.0
+2788,2026-02-07,Lake View,Rice 5kg,6.5,5.0
+2789,2026-02-16,Central,Charger,9.0,3.0
+2790,2026-02-14,East Gate,Cooking Oil 1L,2.2,4.0
+2791,2026-02-20,Lake View,Charger,9.0,5.0
+2792,2026-02-07,Central,Soap Pack,2.5,5.0
+2793,19/02/2026,East Gate,Headphones,18.0,2.0
+2794,2026-02-22,  EAST GATE ,Cooking Oil 1L,2.2,5.0
+2795,2026-02-11,North Park,Cooking Oil 1L,2.2,3.0
+2796,2026-02-08,North Park,Headphones,18.0,5.0
+2797,2026-02-16,North Park,Headphones,18.0,1.0
+2798,2026-02-17,Lake View,T-Shirt,8.0,1.0
+2799,2026-02-03,Central,Rice 5kg,6.5,5.0
+2800,16/02/2026,North Park,Charger,9.0,4.0
+2801,2026-02-05,Central,Soap Pack,2.5,1.0
+2802,2026-02-16,Central,Charger,9.0,5.0
+2803,2026-02-27,North Park,Headphones,18.0,1.0
+2804,2026-02-16,Lake View,Headphones,18.0,4.0
+2805,2026-02-22,  EAST GATE ,Jeans,22.0,2.0
+2806,2026-02-09,  CENTRAL ,Jeans,22.0,1.0
+2807,2026-02-26,Central,T-Shirt,8.0,5.0
+2808,2026-02-23,North Park,Rice 5kg,6.5,5.0
+2809,26/02/2026,Lake View,Soap Pack,2.5,1.0
+2810,2026-02-21,East Gate,Jeans,22.0,1.0
+2811,2026-02-19,Lake View,Headphones,18.0,4.0
+2812,15/02/2026,  LAKE VIEW ,T-Shirt,8.0,1.0
+2813,2026-02-26,Central,Jeans,22.0,4.0
+2814,24/02/2026,Central,Rice 5kg,6.5,5.0
+2815,2026-02-12,Central,Soap Pack,,4.0
+2816,2026-02-03,Lake View,T-Shirt,8.0,2.0
+2817,2026-02-01,North Park,Charger,9.0,1.0
+2818,07/02/2026,Central,Shampoo,3.8,4.0
+2819,2026-02-02,  LAKE VIEW ,Cooking Oil 1L,2.2,1.0
+2820,2026-02-06,East Gate,Shampoo,3.8,
+2821,2026-02-04,North Park,Cooking Oil 1L,2.2,3.0
+2822,2026-02-28,East Gate,T-Shirt,8.0,
+2823,2026-02-03,Lake View,Jeans,22.0,2.0
+2824,2026-02-18,Lake View,Headphones,18.0,4.0
+2825,2026-02-10,East Gate,Charger,9.0,4.0
+2826,2026-02-05,Central,Rice 5kg,6.5,2.0
+2827,2026-02-20,East Gate,Cooking Oil 1L,2.2,2.0
+2828,2026-02-28,East Gate,Shampoo,3.8,1.0
+2829,2026-02-23,East Gate,Cooking Oil 1L,2.2,3.0
+2830,2026-02-28,  LAKE VIEW ,Headphones,18.0,2.0
+2831,2026-02-17,East Gate,Cooking Oil 1L,2.2,1.0
+2832,2026-02-19,East Gate,Rice 5kg,6.5,3.0
+2833,2026-02-05,  EAST GATE ,Headphones,18.0,3.0
+2834,2026-02-24,East Gate,Charger,9.0,1.0
+2835,21/02/2026,East Gate,Cooking Oil 1L,2.2,1.0
+2836,2026-02-08,  NORTH PARK ,Shampoo,3.8,1.0
+2837,2026-02-10,Lake View,T-Shirt,8.0,4.0
+2838,2026-02-18,North Park,T-Shirt,8.0,2.0
+2839,2026-02-01,East Gate,Charger,9.0,1.0
+2840,2026-02-23,East Gate,Soap Pack,2.5,1.0
+2841,2026-02-08,  EAST GATE ,Rice 5kg,6.5,5.0
+2842,2026-02-03,Lake View,Soap Pack,2.5,2.0
+2843,2026-02-10,North Park,T-Shirt,8.0,4.0
+2844,2026-02-24,Central,T-Shirt,8.0,3.0
+2845,2026-02-08,Lake View,T-Shirt,8.0,1.0
+2846,2026-02-16,Lake View,Charger,9.0,2.0
+2847,2026-02-23,Lake View,Headphones,18.0,1.0
+2848,2026-02-01,  LAKE VIEW ,Shampoo,3.8,4.0
+2849,2026-02-22,East Gate,Shampoo,3.8,2.0
+2850,09/02/2026,Central,Jeans,22.0,3.0
+2851,2026-02-20,North Park,Soap Pack,2.5,1.0
+2852,2026-02-06,Lake View,Soap Pack,2.5,5.0
+2853,2026-02-04,East Gate,Cooking Oil 1L,2.2,2.0
+2854,2026-02-23,East Gate,Shampoo,3.8,3.0
+2855,2026-02-23,East Gate,Jeans,22.0,5.0
+2856,2026-02-28,East Gate,Headphones,18.0,4.0
+2857,2026-02-19,  EAST GATE ,Headphones,18.0,4.0
+2858,2026-02-14,Lake View,Shampoo,3.8,5.0
+2859,2026-02-06,Central,Cooking Oil 1L,2.2,1.0
+2860,2026-02-09,  LAKE VIEW ,Cooking Oil 1L,,5.0
+2861,2026-02-19,  LAKE VIEW ,Soap Pack,2.5,3.0
+2862,2026-02-10,  CENTRAL ,T-Shirt,8.0,3.0
+2863,2026-02-14,East Gate,Charger,9.0,2.0
+2864,2026-02-05,Lake View,Charger,9.0,4.0
+2865,2026-02-13,East Gate,Rice 5kg,6.5,5.0
+2866,2026-02-07,Central,Jeans,22.0,4.0
+2867,2026-02-04,East Gate,Shampoo,3.8,1.0
+2868,2026-02-04,North Park,Cooking Oil 1L,2.2,3.0
+2869,2026-02-15,Lake View,T-Shirt,8.0,4.0
+2870,2026-02-11,Lake View,Rice 5kg,6.5,2.0
+2871,2026-02-03,Lake View,Shampoo,3.8,4.0
+2872,2026-02-15,East Gate,T-Shirt,8.0,4.0
+2873,2026-02-05,Central,Shampoo,3.8,1.0
+2874,2026-02-01,  LAKE VIEW ,T-Shirt,,3.0
+2875,2026-02-04,East Gate,Soap Pack,2.5,1.0
+2876,2026-02-13,  CENTRAL ,Headphones,18.0,3.0
+2877,2026-02-27,North Park,Cooking Oil 1L,2.2,2.0
+2878,2026-02-07,North Park,Rice 5kg,6.5,5.0
+2879,2026-02-08,Lake View,T-Shirt,8.0,5.0
+2880,2026-02-07,East Gate,Shampoo,3.8,3.0
+2881,2026-02-10,East Gate,Jeans,,3.0
+2882,2026-02-21,East Gate,Rice 5kg,6.5,
+2883,2026-02-10,North Park,T-Shirt,8.0,4.0
+2884,19/02/2026,Lake View,Charger,9.0,4.0
+2885,2026-02-26,Central,Rice 5kg,6.5,4.0
+2886,2026-02-27,  NORTH PARK ,Shampoo,3.8,5.0
+2887,2026-02-16,  CENTRAL ,Headphones,18.0,5.0
+2888,2026-02-20,  CENTRAL ,T-Shirt,8.0,1.0
+2889,2026-02-26,  EAST GATE ,Cooking Oil 1L,2.2,3.0
+2890,2026-02-23,East Gate,Cooking Oil 1L,2.2,3.0
+2891,2026-02-09,Lake View,Headphones,18.0,3.0
+2892,2026-02-04,Central,Headphones,18.0,3.0
+2893,2026-02-04,Central,Shampoo,3.8,4.0
+2894,2026-02-25,Central,Soap Pack,2.5,3.0
+2895,2026-02-16,Lake View,Headphones,18.0,2.0
+2896,2026-02-09,Central,Cooking Oil 1L,2.2,3.0
+2897,2026-02-10,North Park,Cooking Oil 1L,2.2,5.0
+2898,2026-02-08,  EAST GATE ,Headphones,18.0,2.0
+2899,2026-02-23,East Gate,Cooking Oil 1L,2.2,1.0
+2900,2026-02-18,  EAST GATE ,Headphones,18.0,5.0
+2901,2026-02-25,North Park,Soap Pack,2.5,1.0
+2902,2026-02-09,  LAKE VIEW ,Charger,9.0,4.0
+2903,2026-02-14,Central,Rice 5kg,6.5,5.0
+2904,2026-02-04,East Gate,Charger,9.0,2.0
+2905,2026-02-28,Central,Cooking Oil 1L,2.2,2.0
+2906,2026-02-15,Lake View,Rice 5kg,6.5,2.0
+2907,2026-02-16,  LAKE VIEW ,Jeans,22.0,1.0
+2908,2026-02-12,East Gate,T-Shirt,8.0,1.0
+2909,08/02/2026,  NORTH PARK ,Headphones,18.0,1.0
+2910,27/02/2026,Central,Rice 5kg,6.5,3.0
+2911,2026-02-14,  EAST GATE ,Rice 5kg,6.5,3.0
+2912,19/02/2026,Lake View,T-Shirt,8.0,1.0
+2913,2026-02-02,North Park,Charger,9.0,5.0
+2914,2026-02-08,North Park,Soap Pack,2.5,4.0
+2915,2026-02-23,North Park,Headphones,18.0,1.0
+2916,2026-02-03,North Park,Charger,9.0,5.0
+2917,03/02/2026,North Park,Headphones,18.0,1.0
+2918,2026-02-23,North Park,T-Shirt,8.0,3.0
+2919,2026-02-09,North Park,Jeans,22.0,3.0
+2920,2026-02-08,Central,T-Shirt,8.0,3.0
+2921,2026-02-16,  EAST GATE ,Jeans,22.0,5.0
+2922,2026-02-06,Central,T-Shirt,8.0,5.0
+2923,2026-02-02,Central,T-Shirt,8.0,2.0
+2924,2026-02-01,  CENTRAL ,Soap Pack,2.5,3.0
+2925,2026-02-03,East Gate,Jeans,22.0,5.0
+2926,2026-02-05,North Park,Headphones,18.0,4.0
+2927,20/02/2026,  NORTH PARK ,Charger,9.0,5.0
+2928,2026-02-09,North Park,T-Shirt,8.0,3.0
+2929,03/02/2026,Central,Rice 5kg,6.5,2.0
+2930,2026-02-01,North Park,T-Shirt,8.0,3.0
+2931,2026-02-14,Central,Shampoo,3.8,5.0
+2932,2026-02-24,East Gate,Rice 5kg,6.5,5.0
+2933,2026-02-10,Central,Rice 5kg,6.5,4.0
+2934,02/02/2026,North Park,T-Shirt,8.0,4.0
+2935,2026-02-07,East Gate,Charger,9.0,3.0
+2936,2026-02-14,  EAST GATE ,T-Shirt,8.0,2.0
+2937,2026-02-06,Lake View,Soap Pack,2.5,3.0
+2938,2026-02-28,Central,Rice 5kg,6.5,3.0
+2939,2026-02-22,  NORTH PARK ,Jeans,22.0,5.0
+2940,2026-02-10,Central,Rice 5kg,6.5,3.0
+2941,2026-02-27,Lake View,Headphones,18.0,4.0
+2942,2026-02-10,North Park,Headphones,18.0,1.0
+2943,2026-02-04,Lake View,Charger,9.0,4.0
+2944,2026-02-27,Lake View,Shampoo,3.8,3.0
+2945,2026-02-27,East Gate,Cooking Oil 1L,2.2,5.0
+2946,2026-02-09,North Park,Shampoo,3.8,3.0
+2947,2026-02-17,East Gate,Headphones,18.0,3.0
+2948,2026-02-05,North Park,Cooking Oil 1L,2.2,1.0
+2949,2026-02-18,Lake View,Charger,9.0,5.0
+2950,2026-02-20,Lake View,Cooking Oil 1L,2.2,4.0
+2951,2026-02-20,  EAST GATE ,Rice 5kg,6.5,5.0
+2952,2026-02-16,North Park,Cooking Oil 1L,2.2,1.0
+2953,2026-02-20,East Gate,Headphones,18.0,
+2954,2026-02-16,North Park,T-Shirt,8.0,5.0
+2955,2026-02-23,North Park,Shampoo,3.8,1.0
+2956,2026-02-06,  NORTH PARK ,Jeans,,3.0
+2957,2026-02-14,  LAKE VIEW ,Jeans,22.0,3.0
+2958,2026-02-12,Lake View,T-Shirt,8.0,5.0
+2959,2026-02-15,Central,T-Shirt,8.0,5.0
+2960,04/02/2026,East Gate,Rice 5kg,6.5,5.0
+2961,2026-02-10,  EAST GATE ,Shampoo,3.8,2.0
+2962,2026-02-27,Central,T-Shirt,8.0,3.0
+2963,2026-02-03,East Gate,Cooking Oil 1L,2.2,4.0
+2964,2026-02-18,Lake View,Soap Pack,2.5,5.0
+2965,19/02/2026,Central,Rice 5kg,6.5,1.0
+2966,2026-02-14,  NORTH PARK ,Headphones,18.0,5.0
+2967,2026-02-01,East Gate,Rice 5kg,6.5,2.0
+2968,2026-02-01,North Park,Rice 5kg,6.5,1.0
+2969,2026-02-08,East Gate,Jeans,22.0,4.0
+2970,2026-02-03,North Park,Cooking Oil 1L,2.2,4.0
+2971,2026-02-03,Central,Shampoo,3.8,1.0
+2972,2026-02-05,North Park,Shampoo,3.8,1.0
+2973,2026-02-06,Lake View,Cooking Oil 1L,2.2,5.0
+2974,2026-02-24,  LAKE VIEW ,Headphones,18.0,5.0
+2975,2026-02-18,East Gate,Jeans,22.0,1.0
+2976,2026-02-01,  CENTRAL ,Cooking Oil 1L,2.2,5.0
+2977,2026-02-18,  EAST GATE ,Jeans,22.0,5.0
+2978,2026-02-04,Lake View,Jeans,22.0,5.0
+2979,2026-02-12,Central,T-Shirt,8.0,2.0
+2980,2026-02-02,East Gate,T-Shirt,8.0,3.0
+2981,2026-02-03,North Park,Charger,9.0,5.0
+2982,04/02/2026,Lake View,Soap Pack,2.5,5.0
+2983,2026-02-13,Lake View,Soap Pack,2.5,4.0
+2984,2026-02-13,Central,T-Shirt,8.0,1.0
+2985,2026-02-10,  CENTRAL ,Headphones,18.0,1.0
+2986,2026-02-18,Lake View,Jeans,22.0,2.0
+2987,2026-02-21,North Park,Rice 5kg,6.5,1.0
+2988,2026-02-21,  CENTRAL ,Soap Pack,2.5,1.0
+2989,2026-02-17,Central,Jeans,22.0,1.0
+2990,16/02/2026,East Gate,Cooking Oil 1L,2.2,4.0
+2991,2026-02-14,Central,Charger,9.0,3.0
+2992,2026-02-07,Central,Headphones,18.0,3.0
+2993,2026-02-14,Lake View,Headphones,18.0,5.0
+2994,01/02/2026,Central,Rice 5kg,6.5,3.0
+2995,2026-02-28,Lake View,T-Shirt,,3.0
+2996,2026-02-11,Lake View,T-Shirt,8.0,2.0
+2997,2026-02-22,Lake View,Jeans,22.0,3.0
+2998,2026-02-27,North Park,Headphones,18.0,1.0
+2999,2026-02-14,East Gate,Shampoo,3.8,3.0
+2037,2026-02-08,  LAKE VIEW ,Cooking Oil 1L,2.2,3.0
+2726,2026-02-04,  EAST GATE ,Jeans,22.0,4.0
+2846,2026-02-16,Lake View,Charger,9.0,2.0
+2295,2026-02-12,North Park,T-Shirt,8.0,5.0
+2924,2026-02-01,  CENTRAL ,Soap Pack,2.5,3.0
+2658,2026-02-08,Central,Shampoo,3.8,5.0
+2682,2026-02-02,Lake View,Soap Pack,2.5,1.0
+2286,2026-02-24,East Gate,Soap Pack,2.5,5.0
+2880,2026-02-07,East Gate,Shampoo,3.8,3.0
+2272,2026-02-26,Lake View,Charger,9.0,4.0
+2137,2026-02-12,Lake View,Shampoo,3.8,3.0
+2954,2026-02-16,North Park,T-Shirt,8.0,5.0
+2515,2026-02-14,East Gate,Jeans,22.0,5.0
+2788,2026-02-07,Lake View,Rice 5kg,6.5,5.0
+2860,2026-02-09,  LAKE VIEW ,Cooking Oil 1L,,5.0
+2640,2026-02-23,  EAST GATE ,T-Shirt,8.0,
+2737,03/02/2026,Central,Charger,9.0,1.0
+2683,2026-02-11,Lake View,Cooking Oil 1L,2.2,4.0
+2412,2026-02-02,East Gate,Jeans,22.0,2.0
+2071,2026-02-24,Central,Cooking Oil 1L,2.2,3.0
+2213,2026-02-11,East Gate,Headphones,18.0,2.0
+2067,2026-02-13,North Park,Soap Pack,2.5,4.0
+2231,2026-02-19,  CENTRAL ,T-Shirt,8.0,2.0
+2856,2026-02-28,East Gate,Headphones,18.0,4.0
+2197,2026-02-28,Central,Shampoo,3.8,2.0
